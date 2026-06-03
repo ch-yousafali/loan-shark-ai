@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^\\./venv/bin/python --version$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}

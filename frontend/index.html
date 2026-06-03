@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LoanShark AI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand-mark">🦈</span>
+        <div>
+          <strong>LoanShark AI</strong>
+          <span>Loan contract scanner</span>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#analyzer">Analyzer</a>
+        <a href="#about">About</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero-section">
+        <div class="hero-copy">
+          <p class="eyebrow">Easy loan review for everyday borrowers</p>
+          <h1>Scan your loan before it bites.</h1>
+          <p>Upload or paste a loan contract and get a predatory risk score, clause warnings, and clear guidance fast.</p>
+          <button id="startScanButton" class="button button-primary">Start a Scan</button>
+        </div>
+        <div class="hero-panel">
+          <div class="panel-card">
+            <h2>What LoanShark AI checks</h2>
+            <ul>
+              <li>High APR and hidden fees</li>
+              <li>Auto debit & wage assignment</li>
+              <li>Rollover and balloon clauses</li>
+              <li>Binding arbitration / legal waivers</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="analyzer" class="analyzer-section">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Analyzer</p>
+            <h2>Analyze a loan agreement</h2>
+          </div>
+          <p class="section-copy">Paste contract text or upload a plain text file and see risk insights from the backend.</p>
+        </div>
+
+        <div class="tool-grid">
+          <div class="input-card">
+            <div class="input-mode-tabs">
+              <button class="tab-button active" data-mode="text">Paste text</button>
+              <button class="tab-button" data-mode="file">Upload file</button>
+            </div>
+
+            <div id="textMode" class="input-mode active">
+              <label for="loanText">Loan contract text</label>
+              <textarea id="loanText" rows="10" placeholder="Paste the loan text here..."></textarea>
+            </div>
+
+            <div id="fileMode" class="input-mode">
+              <label for="loanFile">Upload a text file</label>
+              <input id="loanFile" type="file" accept=".txt" />
+              <p class="hint-text">Use a plain text file. PDF/image upload is not available in this version.</p>
+            </div>
+
+            <div class="actions-row">
+              <button id="analyzeButton" class="button button-primary">Analyze this loan</button>
+              <span id="inputError" class="input-error"></span>
+            </div>
+          </div>
+
+          <div class="results-card" id="resultsCard">
+            <div class="results-empty" id="emptyState">
+              <p>After analysis, you’ll see the risk score, top reasons, and flagged clauses here.</p>
+            </div>
+            <div class="loader-panel hidden" id="loadingState">
+              <div class="loader"></div>
+              <p>Analyzing your loan… please wait.</p>
+            </div>
+            <div class="results-content hidden" id="resultsContent">
+              <div class="summary-card">
+                <div>
+                  <p class="eyebrow">Overall Risk</p>
+                  <h3 id="riskLabel">Pending</h3>
+                </div>
+                <div class="score-badge">
+                  <span id="riskScore">0</span>
+                  <small>/ 100</small>
+                </div>
+              </div>
+              <div class="detail-row">
+                <div class="stat-card">
+                  <span>Confidence</span>
+                  <strong id="riskConfidence">Medium</strong>
+                </div>
+                <div class="stat-card">
+                  <span>Category</span>
+                  <strong id="riskCategory">Awaiting result</strong>
+                </div>
+              </div>
+              <div class="result-block">
+                <h4>Top reasons</h4>
+                <ul id="reasonsList" class="result-list"></ul>
+              </div>
+              <div class="result-block">
+                <h4>Flagged snippets</h4>
+                <div id="highlightsList" class="highlights-list"></div>
+              </div>
+              <div class="result-note">
+                <p>LoanShark AI provides educational analysis only. It is not legal or financial advice.</p>
+              </div>
+              <button id="scanAgainButton" class="button button-secondary">Scan another loan</button>
+            </div>
+            <div class="error-panel hidden" id="errorState">
+              <h4>Analysis failed</h4>
+              <p id="errorMessage">Please try again or use a clearer document.</p>
+              <button id="retryButton" class="button button-secondary">Try again</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about-section">
+        <div class="about-card">
+          <p class="eyebrow">About LoanShark AI</p>
+          <h2>Simple loan risk analysis for smarter decisions</h2>
+          <p>LoanShark AI scans written loan agreements for predatory patterns like high APR, auto-debit clauses, rollover language, and arbitration requirements. The frontend sends your contract text to the backend API and displays a clean, easy-to-read report.</p>
+          <div class="about-grid">
+            <div>
+              <h4>Why it matters</h4>
+              <p>Many predatory contracts hide dangerous terms in dense wording. This tool makes the risk visible quickly.</p>
+            </div>
+            <div>
+              <h4>How it works</h4>
+              <p>The backend uses hybrid rule-based analysis and a lightweight machine learning model to generate a predatory risk score and identify problematic clauses.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>LoanShark AI is for educational use only. Not legal advice.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#analyzer">Analyzer</a>
+        <a href="#about">About</a>
+      </div>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

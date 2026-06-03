@@ -1,0 +1,35 @@
+PAYDAY LOAN AGREEMENT
+
+Borrower: Jane Doe
+Lender: QuickCash Financial LLC
+
+Loan Amount: $320.00
+Origination Fee: $32.00 (10% of principal)
+APR: 524% per annum
+Term: 14 days
+Repayment Due Date: 14 days from funding
+
+1. PAYMENT TERMS
+The Borrower agrees to repay the full principal amount of $320.00 plus the origination fee of $32.00 for a total repayment amount of $352.00.
+
+2. AUTOMATIC DEBIT AUTHORIZATION
+The Borrower authorizes the Lender to initiate an ACH debit or electronic funds transfer from the Borrower’s bank account on the due date for the full repayment amount. If funds are insufficient, the Lender may attempt electronic payment up to three (3) additional times.
+
+3. RENEWAL AND ROLLOVER
+If the Borrower is unable to pay the balance by the due date, the loan may be automatically renewed for an additional 14-day period. A renewal fee equal to the original finance charge will be added to the outstanding balance.
+
+4. PREPAYMENT PENALTY
+The Borrower may prepay this loan in full at any time; however, a prepayment processing fee of $20.00 will still apply.
+
+5. DEFAULT AND COLLECTION
+If payment is not received within five (5) days after the due date, the Lender may assess a late fee of $40.00 and refer the account to an outside collection agency. The Borrower agrees to pay all collection costs, attorney fees, and court costs incurred in the enforcement of this Agreement.
+
+6. LEGAL WAIVERS
+The Borrower waives any right to a jury trial and agrees that any dispute arising under this Agreement will be resolved through binding arbitration in the state of Delaware.
+
+7. REPRESENTATIONS AND WARRANTIES
+The Borrower represents that all information provided is true and correct, and that the Borrower authorizes the Lender to verify bank account information using third-party data sources.
+
+SIGNATURES
+Borrower: ____________________________    Date: ____________
+Lender: _____________________________    Date: ____________
